@@ -1,6 +1,6 @@
 cask "towel" do
-  version "0.3.0"
-  sha256 "cac520bfa97c74b802e20953d49a5a80e3900064055bb39b83ae01b074943354"
+  version "0.3.1"
+  sha256 "f3ec3b32abf6197d71fb3494f6e00c893b55f3be0ac121901b11be7db261db5a"
 
   url "https://github.com/BEX-Robotics/towel/releases/download/v#{version}/Towel-#{version}-macos-arm64.dmg"
   name "Towel"
